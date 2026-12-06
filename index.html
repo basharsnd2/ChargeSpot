@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b0a" />
+    <meta
+      name="description"
+      content="ChargeSpot – Electric Vehicle Charging Station Management System"
+    />
+    <title>ChargeSpot | EV Charging Management</title>
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
+    <link rel="stylesheet" href="assets/styles.css?v=8.8" />
+    <link rel="stylesheet" href="assets/electric.css?v=8.7" />
+    <link rel="stylesheet" href="assets/studio.css?v=9.3" />
+    <link rel="stylesheet" href="assets/neon.css?v=9.4" />
+    <link rel="stylesheet" href="assets/pages.css?v=8.1" />
+    <link rel="stylesheet" href="assets/polish.css?v=9.6" />
+  </head>
+  <body>
+    <div id="app"><p class="boot-message" role="status">Loading ChargeSpot…</p></div>
+    <div id="site-intro" class="site-intro" aria-hidden="true" inert hidden>
+      <div class="intro-signature">
+        <div class="intro-emblem"><img src="assets/icon.svg" alt="" width="68" height="68"></div>
+        <span class="intro-wordmark" dir="ltr">Charge<span>Spot</span></span>
+        <span class="intro-track"></span>
+      </div>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="assertive"></div>
+    <div id="booking-success-layer" class="booking-success-layer" aria-hidden="true" inert></div>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+    <script src="assets/locale.js?v=9.8" defer></script>
+    <script type="module" src="assets/app.js?v=9.8"></script>
+    <script src="assets/polish.js?v=8" defer></script>
+  </body>
+</html>
